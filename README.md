@@ -1,32 +1,32 @@
 # scrap_cantinero
 
-Scrape and normalize Strava.cz canteen menus into a simple JSON structure.
+Skript pro stazeni a normalizaci jidelniku Strava.cz do jednoducheho JSON formatu.
 
-## Requirements
+## Pozadavky
 
 - Python 3.10+
 - `requests`
 
-Install deps:
+Instalace zavislosti:
 
 ```bash
 python -m pip install requests
 ```
 
-## Usage
+## Pouziti
 
 ```bash
 python strava_menu.py "https://app.strava.cz/jidelnicky?jidelna=3707"
 ```
 
-The script outputs JSON to stdout. It also reads these files next to the script:
+Skript vypisuje JSON na stdout. Nacte take tyto soubory vedle skriptu:
 
-- `strava_blocklist.json` for blocked words
-- `strava_others_whitelist.json` for allowed "other" meal types
+- `strava_blocklist.json` pro zakazana slova
+- `strava_others_whitelist.json` pro povolene typy "other"
 
-## Optional email notifications
+## Volitelne email notifikace
 
-You can configure SMTP and notification email via environment variables:
+SMTP a cilovy email lze nastavit pomoci promennych prostredi:
 
 - `STRAVA_NOTIFY_EMAIL`
 - `STRAVA_SMTP_HOST`
